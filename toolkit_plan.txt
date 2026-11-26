@@ -1,0 +1,25 @@
+PERSONAL MINI-TOOLKIT — PROJECT PLAN (WEEK 8)
+Repository: plp-python-week8
+
+1. CHOSEN TOOLS (3)
+- Tool 1 (Quick Task List): Lets the user add, view, or remove tasks in a live list during the session.
+- Tool 2 (Number Guess Challenge): Lets the user guess a secret number between 1 and 20 with higher/lower hints until they win.
+- Tool 3 (Study Score & Grade Checker): Converts a test score (0-100) into a letter grade and tailored study tip.
+
+2. ONE-SENTENCE DESCRIPTIONS
+- Quick Task List: Stores and updates a session task list so you can add items, view your list, or mark completed tasks as removed.
+- Number Guess Challenge: Picks a random number from 1 to 20 and guides you with feedback until you guess it right.
+- Study Score & Grade Checker: Evaluates a numeric score from 0 to 100 and displays a letter grade with practical revision advice.
+
+3. EXACT MENU TEXT
+=== Personal Mini-Toolkit ===
+1. Quick Task List
+2. Number Guess Challenge
+3. Study Score & Grade Checker
+4. Quit
+
+4. CONCEPTS USED PER TOOL
+- Main Menu Loop: while loop, input/output, if / elif / else routing, invalid input handling, f-strings.
+- Tool 1 (Quick Task List): list (append, remove/pop, indexing), while/for loops, conditionals, f-strings.
+- Tool 2 (Number Guess Challenge): while loop, conditionals (if / elif / else), input validation, f-strings.
+- Tool 3 (Study Score & Grade Checker): conditionals (if / elif / else), input validation, f-strings.
